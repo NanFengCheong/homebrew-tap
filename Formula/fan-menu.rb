@@ -32,8 +32,8 @@ class FanMenu < Formula
   test do
     app = libexec/"FanMenu.app/Contents/MacOS/FanMenu"
     helper = libexec/"FanMenu.app/Contents/Helpers/fanmenu-helper"
-    assert_path app
-    assert_path helper
+    assert_path_exists app
+    assert_path_exists helper
     assert_predicate app, :executable?
     assert_predicate helper, :executable?
   end
