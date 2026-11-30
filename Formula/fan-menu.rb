@@ -1,10 +1,10 @@
 class FanMenu < Formula
   desc "Native macOS menu bar fan controller for Apple Silicon"
   homepage "https://github.com/NanFengCheong/mac-fan-menu"
-  url "https://github.com/NanFengCheong/mac-fan-menu/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "3537ae9fc295e52db70deb1bdae19749cbd699d770f60aefeccd64262083d51f"
+  url "https://github.com/NanFengCheong/mac-fan-menu/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "6f8251fe58a9d15749bfbd7fb20a2b9b2b8169d604d59c7e7596c69cbef09a4e"
   license "MIT"
-  version "0.1.1"
+  version "0.1.2"
 
   depends_on macos: :sonoma
 
