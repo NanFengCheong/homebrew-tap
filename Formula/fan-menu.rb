@@ -24,8 +24,8 @@ class FanMenu < Formula
           /usr/local/bin/fanmenu-helper
 
       Without it the app still reads temperatures but will not drive the fans.
-      Quit Macs Fan Control or other fan tools first; their privileged
-      helpers win writes and this app will warn you about the conflict.
+      Quit other fan-control tools first; their privileged helpers win
+      writes and this app will warn you about the conflict.
     EOS
   end
 
