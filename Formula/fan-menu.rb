@@ -1,10 +1,10 @@
 class FanMenu < Formula
   desc "Native macOS menu bar fan controller for Apple Silicon"
   homepage "https://github.com/NanFengCheong/mac-fan-menu"
-  url "https://github.com/NanFengCheong/mac-fan-menu/archive/refs/tags/v0.1.6.tar.gz"
-  sha256 "518230d38ef99fe38d3120ed38ea93d71eb36cba89a60a25f6309d927fdee1fc"
+  url "https://github.com/NanFengCheong/mac-fan-menu/archive/refs/tags/v0.1.7.tar.gz"
+  sha256 "c11eb6dec1b132344a53e329c47b3b1cd5a9f9420bce035bc5eb8681d5933141"
   license "MIT"
-  version "0.1.6"
+  version "0.1.7"
 
   depends_on macos: :sonoma
 
@@ -19,7 +19,7 @@ class FanMenu < Formula
         open #{opt_libexec}/FanMenu.app
 
       Fan writes need the root-owned setuid helper (one-time):
-        sudo install -m 4555 -o root -o wheel \\
+        sudo install -m 4555 -o root -g wheel \\
           #{opt_libexec}/FanMenu.app/Contents/Helpers/fanmenu-helper \\
           /usr/local/bin/fanmenu-helper
 
